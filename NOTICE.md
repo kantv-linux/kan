@@ -31,7 +31,7 @@ tree for the configuration actually used governs.
 - GNU C Library (glibc) — LGPL-2.1-or-later
 - musl libc — MIT
 
-## System core & utilizes
+## System core & utilities
 
 - GNU userland tools (bash, coreutils, grep, sed, gawk, tar, gzip, findutils,
   diffutils, ...) — GPL-3.0-or-later
