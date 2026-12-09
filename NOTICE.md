@@ -31,7 +31,7 @@ tree for the configuration actually used governs.
 - GNU C Library (glibc) — LGPL-2.1-or-later
 - musl libc — MIT
 
-## Core system and userland
+## System core & utilizes
 
 - GNU userland tools (bash, coreutils, grep, sed, gawk, tar, gzip, findutils,
   diffutils, ...) — GPL-3.0-or-later
@@ -136,8 +136,13 @@ license; see the license file in each component's source tree.
 - screenshot  — GPL-3.0
 - Firefox — [Mozilla Public License](https://www.mozilla.org/en-US/MPL/)
 - MiMo Code — MIT
+
+
+## AI
+- llama.cpp — MIT
 - Linger — [Linger Open Source License](https://github.com/kantv-linux/linger/blob/main/LICENSE)
 - Kan-Agent — MIT
+
 
 ## Firmware and hardware enablement
 
