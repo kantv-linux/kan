@@ -18,13 +18,6 @@
 
 <!--<h1 align="center">Kan-Linux</h1>-->
 
-<p align="center">
-  <strong>English</strong> |
-  <a href="/docs/README.zh-CN.md">中文</a>
-</p>
-
-<br>
-
 ## Description
 
 **Kan-Linux**(or KanLinux) is a **Concise**, **Security** and **Agent‑First** Linux distribution\. The name **Kan(勘)** derives from *Instructions for Practical Living* by [Wang Yangming](https://en.wikipedia.org/wiki/Wang_Yangming), representing the philosophy of breaking through technical obscurations and returning to the system’s original simplicity\. The name **Kan(勘)** also stands for "*see through the delusions and return to simplicity*".
