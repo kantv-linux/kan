@@ -34,7 +34,7 @@ Apart from the specific conditions mentioned above, all other rights and
 restrictions follow the Apache License 2.0. Detailed information about the
 Apache License 2.0 can be found at http://www.apache.org/licenses/LICENSE-2.0.
 
-Third-party code and assets listed in the NOTICE file keep their own licenses;
+Third-party code and assets listed in the [NOTICE](https://github.com/kan-linux/kan/blob/master/NOTICE.md) file keep their own licenses;
 the conditions above apply only to the producer's own code.
 
 The producer is Kan-Linux.org, the copyright holder of Kan-Linux.

@@ -112,6 +112,7 @@ tree for the configuration actually used governs.
   configuration
 - x264 — GPL-2.0-only
 - x265 — GPL-2.0-only
+- GStreamer — LGPL-2.1-or-later
 - v4l-utils — LGPL-2.1-or-later
 
 ## Desktop, compositor
