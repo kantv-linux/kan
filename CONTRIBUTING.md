@@ -44,10 +44,9 @@ TBD
 6. screenshot(we maintain our own downstream fork): https://github.com/kan-linux/screenshot
 7. ggml-hexagon(based on llama.cpp, we maintain our own downstream fork): https://github.com/kan-linux/ggml-hexagon
 8. kernel: https://github.com/kan-linux/kernel
-9. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
-10. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
-11. shirudo: https://github.com/kan-linux/shirudo
-12. linger(Linger is An Open-Source Personal Agent That Runs Fully on Your PC, TypeScript  + Go ): https://github.com/kantv-linux/linger
+9. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
+10. shirudo: https://github.com/kan-linux/shirudo
+11. linger(Linger is An Open-Source Personal Agent That Runs Fully on Your PC, TypeScript  + Go ): https://github.com/kantv-linux/linger
 
 All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which was released on Nov 28, 2026), pls refer to https://github.com/kantv-linux/kan/discussions/54 . **Feel free to join the corresponding projects according to your expertise.**
 
