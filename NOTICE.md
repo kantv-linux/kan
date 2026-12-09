@@ -44,6 +44,7 @@ tree for the configuration actually used governs.
 - GRUB — GPL-3.0-or-later
 - Syslinux — GPL-2.0-or-later
 - Qemu — under GPLv2
+- stress/stress-ng — GPL-2.0-or-later
 
 ## Cryptography and networking
 
