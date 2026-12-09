@@ -49,7 +49,7 @@ TBD
 11. shirudo: https://github.com/kan-linux/shirudo
 12. linger(Linger is An Open-Source Personal Agent That Runs Fully on Your PC, TypeScript  + Go ): https://github.com/kantv-linux/linger
 
-All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which will be released on Nov 28, 2026), pls refer to https://github.com/kantv-linux/kan/discussions/54 . **Feel free to join the corresponding projects according to your expertise.**
+All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which was released on Nov 28, 2026), pls refer to https://github.com/kantv-linux/kan/discussions/54 . **Feel free to join the corresponding projects according to your expertise.**
 
 
 ## Language policy and AI policy
