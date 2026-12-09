@@ -64,9 +64,9 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 - Tested and verified on limited x86-64 laptops and PCs
 - Built-in support for AMD and Intel GPUs. Nvidia GPU support requires assistance from the built-in Agent or a domain specialist
 - The installer supports only single-OS installation to a specified partition or a standalone disk among multiple disks, and LUKS full disk encryption is not supported(this is a design choice, pls refer to ["why we do not offer dual‑boot or multi‑boot installation modes and LUKS feature in Kan‑Linux"](https://github.com/kan-linux/kan/discussions/27)).
-- Potential undisclosed vulnerabilities in the Linux kernel and featured components
+- Security issues(potential undisclosed vulnerabilities in the Linux kernel and featured components)
 - UI/UX issues(such as workspace focus issue, ...)
-- Stability issues
+- Stability issues(such as rendering issue, fcitx issue, ...)
 
 ## Acknowledgements
 - Inspired by Omarchy(**"Convention over Configuration"**) and [Omarchy's desktop shell](https://github.com/omacom/omarchy)
