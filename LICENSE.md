@@ -1,64 +1,43 @@
-# License for Kan-Linux (Kan)
+# Source Available License
 
-Copyright © 2026 Kan-Linux.org
+Kan-Linux (Kan) is licensed under a modified version of the Apache
+License 2.0, with the following additional conditions:
 
-## Scope
-This license applies only to source code, binaries and creative works
-authored and owned by Kan-Linux.org, distributed as part of Kan-Linux,
-including pre-built root filesystem artifacts and live ISO build assets.
-It does NOT apply to third-party software, libraries, firmware, or assets;
-those remain subject to their own respective licenses.
+1. Kan-Linux may be used commercially, including by a company for its own
+work and as a backend for its own OS. A commercial license must be
+obtained from the producer when either condition below applies:
 
-## Granted Rights
-Subject to compliance with all terms below, Kan-Linux.org grants you a
-worldwide, non-exclusive, royalty-free license to:
-- download, run, copy and store the provided binary artifacts, including
-  the Kan-Linux root filesystem;
-- use the artifacts locally to reproduce, build and test matching Kan-Linux
-  live ISO images;
-- modify the corresponding Kan-Linux source code (made separately available),
-  build derivative binaries, and package and distribute derivative builds;
-- use the software for commercial purposes, including internal business use,
-  integration and packaging into your own operating system products.
+   a. Hosted service: Unless explicitly authorized by the producer in writing,
+   you may not use the Kan-Linux source code or binary artifacts to offer Kan-Linux
+   to third parties as a hosted or managed service.
+   - Hosted Service Definition: For the purposes of this license, a hosted
+   or managed service is one where you run Kan-Linux for people outside
+   your own organization, whether all of them share one deployment or each
+   has its own.
+   - This restriction does not apply to static mirror distribution: serving
+   unmodified ISO, rootfs or release files solely for end-user download
+   is not considered a hosted or managed service under this license.
 
-## Restrictions
-1. Hosted and Managed Service Restriction
-   You may not offer Kan-Linux, or a substantial derivative of Kan-Linux,
-   to third parties as a hosted, managed, on-demand or cloud service without
-   prior written authorization from Kan-Linux.org.
-   This restriction does not apply to your internal use within your own
-   organization.
-   This restriction also does not apply to static mirror distribution:
-   serving unmodified ISO, rootfs or release files solely for end-user
-   download is not considered a hosted or managed service under this license.
+   b. LOGO and copyright information: In the process of using Kan-Linux,
+   you may not remove or modify the LOGO or copyright information presented
+   within the Kan-Linux operating system user interface.
+   - This restriction does not apply to derivative systems that replace the
+   entire user interface shell of Kan-Linux, provided they do not present
+   Kan-Linux branding as part of their own product interface.
 
-2. Trademark and Attribution
-   This license does not grant any trademark rights.
-   You may not use the “Kan-Linux” name, logo, branding or trade dress
-   without written approval.
-   You must retain required copyright notices embedded within the software.
-   Derivative works may not be represented as official Kan-Linux releases.
+2. As a contributor, you agree that:
 
-3. Contributions
-   By submitting contributions (code, documentation, patches, assets) to this
-   project, you grant Kan-Linux.org a perpetual, worldwide, non-exclusive,
-   royalty-free right and license to use, modify, distribute, sublicense
-   and commercialize the contribution in connection with Kan-Linux.
+   a. Your contributed code may be used for commercial purposes, including but
+   not limited to its cloud business operations.
 
-## Source Availability
-Binary artifacts such as rootfs are distributed without bundled source code.
-Corresponding Kan-Linux authored source code is made separately available
-according to this license. This license does not alter the source-code
-obligations required by licenses of included third-party components.
+Apart from the specific conditions mentioned above, all other rights and
+restrictions follow the Apache License 2.0. Detailed information about the
+Apache License 2.0 can be found at http://www.apache.org/licenses/LICENSE-2.0.
 
-## Disclaimer
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
-DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
-OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
-USE OR OTHER DEALINGS IN THE SOFTWARE.
+Third-party code and assets listed in the NOTICE file keep their own licenses;
+the conditions above apply only to the producer's own code.
 
-## Termination
-If you breach any term of this license, all rights granted under this license
-terminate automatically. Kan-Linux.org may, at its discretion, restore
-the license if the breach is cured.
+The producer is Kan-Linux.org, the copyright holder of Kan-Linux.
+
+© 2026 Kan-Linux.org
+
