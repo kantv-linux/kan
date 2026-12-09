@@ -50,7 +50,7 @@ tree for the configuration actually used governs.
 - Syslinux — GPL-2.0-or-later
 - Qemu — under GPLv2
 - Samba — GPLv3-or-later
-- stress/stress-ng — GPL-2.0-or-later
+- stress/stress-ng/sysbench — GPL-2.0-or-later
 
 ## Cryptography and networking
 
