@@ -26,7 +26,7 @@ No particular domains of the codebase are necessarily on or off-limits for contr
 
 #### Prerequisites
 
-download and install Kan-Linux v0.3.6(will be released on Dec 12, 2026) firstly
+Download and install Kan-Linux v0.3.6(will be released on Dec 12, 2026) firstly
 
 
 #### Build Kan-Linux LiveISO locally
