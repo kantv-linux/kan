@@ -31,6 +31,11 @@ tree for the configuration actually used governs.
 - GNU C Library (glibc) — LGPL-2.1-or-later
 - musl libc — MIT
 
+## LLVM toolchain
+
+- LLVM — Apache-2.0 with LLVM-exception
+- LLVM utilities — Apache-2.0 with LLVM-exception
+
 ## System core & utilities
 
 - GNU userland tools (bash, coreutils, grep, sed, gawk, tar, gzip, findutils,
