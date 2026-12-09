@@ -137,6 +137,7 @@ license; see the license file in each component's source tree.
 - Firefox — [Mozilla Public License](https://www.mozilla.org/en-US/MPL/)
 - MiMo Code — MIT
 - Linger — [Linger Open Source License](https://github.com/kantv-linux/linger/blob/main/LICENSE)
+- Kan-Agent — MIT
 
 ## Firmware and hardware enablement
 
