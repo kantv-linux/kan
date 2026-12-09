@@ -135,13 +135,13 @@ license; see the license file in each component's source tree.
 - Wireshark — GPL-2.0-or-later
 - screenshot  — GPL-3.0
 - Firefox — [Mozilla Public License](https://www.mozilla.org/en-US/MPL/)
-- MiMo Code — MIT
 
 
 ## AI
 - llama.cpp — MIT
 - Linger — [Linger Open Source License](https://github.com/kantv-linux/linger/blob/main/LICENSE)
 - Kan-Agent — MIT
+- MiMo Code — MIT
 
 
 ## Firmware and hardware enablement
