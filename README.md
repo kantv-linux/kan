@@ -74,8 +74,16 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 - Thanks to the entire local AI community
 - The Kan Linux project wants to recognize and thank the hard work of Linux community & local AI community put in. We are grateful to be part of the Linux community & local AI community and provide this modern Desktop Linux operating system
 
+
+## Feature Request
+
+Have an idea? [Open a feature request](https://github.com/kan-linux/kan/issues) and describe the problem it would solve.
+
 ## License and Trademarks
-This project may include trademarks or logos belonging to third parties. Use of any third-party trademarks is governed by their respective policies.
+
+This **repository** is licensed under the [License for Kan-Linux (Kan)](https://github.com/kan-linux/kan/blob/master/LICENSE.md).
+
+This **repository** and **project** may include trademarks or logos belonging to third parties. Use of any third-party trademarks is governed by their respective policies.
 
 We respect IPR(intellectual property rights), and we will continuously improve our compliance practices, actively contribute to the Linux community.
 
