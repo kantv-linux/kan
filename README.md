@@ -60,9 +60,8 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 
 #### Limitations
 - Currently focus on x86-64 laptops, PCs and hardware
-- [Kan-Agent](https://github.com/kan-linux/kan-agent) is under development
-- Tested and verified on limited x86-64 laptops and PCs
-- Built-in support for AMD and Intel GPUs. Nvidia GPU support requires assistance from the built-in Agent or a domain specialist
+- [Kan-Agent](https://github.com/kan-linux/kan-agent) and other Agent-First components are under development
+- Tested and verified on limited x86-64 laptops and PCs, built-in support for AMD and Intel GPUs. Nvidia GPU support requires assistance from the built-in Agent or a domain specialist
 - The installer supports only single-OS installation to a specified partition or a standalone disk among multiple disks, and LUKS full disk encryption is not supported(this is a design choice, pls refer to ["why we do not offer dual‑boot or multi‑boot installation modes and LUKS feature in Kan‑Linux"](https://github.com/kan-linux/kan/discussions/27)).
 - Security issues(potential undisclosed vulnerabilities in the Linux kernel and featured components)
 - UI/UX issues(such as workspace focus issue, ...)
