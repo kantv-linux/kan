@@ -65,8 +65,10 @@ tree for the configuration actually used governs.
 
 - Python — PSF-2.0
 - Perl — Artistic-1.0 / GPL-1.0-or-later (dual)
+- Node.js  — MIT
+- Java — GPLv2+CPE+OTN+NFTC
 - Additional language runtimes and their standard libraries (including vendored
-  prebuilt tooling, such as Java, Go, Rust) — each under its own license; see the corresponding source
+  prebuilt tooling, such as Go, Rust) — each under its own license; see the corresponding source
   or prebuilt distribution's license text
 
 ## Build and development tools
