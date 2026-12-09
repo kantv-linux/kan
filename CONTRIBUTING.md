@@ -54,7 +54,7 @@ All of these fully open-source projects can be built and tested since Kan-Linux 
 
 ## Language policy and AI policy
 
-- To facilitate clear and effective communication, all discussions, comments, documentation and PRs in this project should be conducted in English. English and Chinese are both fine for issues, discussions and wiki.
+- To facilitate clear and effective communication, all discussions, comments, documentation and PRs in this project **should be** conducted in English. **English and Chinese are both fine** for issues, discussions and wiki.
 - Discussions, issues and PRs should include human-written content. AI-assisted polish is accepted and welcomed (many of us are non-native English speakers). What matters is not who typed the content but whether a human understands it.
 -  A PR represents a long-term commitment — maintainers must review, integrate and support your code indefinitely. What matters is not who wrote the code but whether a human understands it: either fully, or at the 70–90% level, and is able to explain major changes to reviewers, even with AI assistance.
 -  Fully automated AI-generated content and fully automated PRs are not permitted. We value human connection and communication over fully AI-driven interaction. In other words, Human in the Loop.
