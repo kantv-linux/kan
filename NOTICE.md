@@ -102,9 +102,8 @@ tree for the configuration actually used governs.
 - Little CMS (lcms2) — MIT
 - librsvg — LGPL-2.1-or-later / MPL-1.1 (dual)
 
-## GUI toolkits and accessibility
+## GUI toolkits
 
-- GLib / GObject / GIO — LGPL-2.1-or-later
 - GTK 3 and GTK 4 — LGPL-2.1-or-later
 - Qt 6 — LGPLv3 / GPLv3
 
@@ -146,6 +145,10 @@ license; see the license file in each component's source tree.
 - screenshot  — GPL-3.0
 - Firefox — [Mozilla Public License](https://www.mozilla.org/en-US/MPL/)
 
+## Other CLI utilities( to make AI Agent happy)
+
+The components in this section are each distributed under their own open-source
+license; see the license file in each component's source tree.
 
 ## AI
 - llama.cpp — MIT
