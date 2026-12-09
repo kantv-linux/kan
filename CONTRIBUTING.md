@@ -62,5 +62,5 @@ All of these fully open-source projects can be built and tested since Kan-Linux 
 
 ## License of contributions
 
-By contributing, you agree to the contributor terms in LICENSE: the producer may make the license stricter or more relaxed.
+By contributing, you agree to the contributor terms in [LICENSE](https://github.com/kan-linux/kan/blob/master/LICENSE.md): the producer may make the license stricter or more relaxed.
 
