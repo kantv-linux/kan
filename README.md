@@ -53,41 +53,6 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - Maintain a balance between Agent-first automation and plain human-readable interfaces and workflows.
 
 
-## How to contribute
-
-#### Open-KanLinux vs KanLinux OS
-
-The implementation of Kan-Linux OS is not fully open-sourced for now:
-  - This repository hosts **Open‑KanLinux**, which is the open‑source subset of Kan‑Linux OS. This separation is conceptually similar to the relationship between OpenHarmony (open‑source foundation) and HarmonyOS (commercial product built upon OpenHarmony): the open‑source part exposes base components, while the complete commercial product includes additional closed‑source proprietary layers.
-
-  - Similarly, it is clear that Xiaomi HyperOS will not be fully open-sourced, although its mobile variant is built upon Android.
-
-  - We do not seek open-source sponsorship and are self-funded.
-
-  - We will make Kan-Linux as secure as possible(verify with the built-in Wireshark or your white-box environment).
-  That said, community contributions to other fully open components (such as Kan-Agent, desktop-shell) or upstream components (such as
-          <a href="https://github.com/hyprwm/Hyprland" target="_blank" rel="noopener">Hyprland</a>,
-          <a href="https://github.com/quickshell-mirror/quickshell" target="_blank" rel="noopener">Quickshell</a>,
-          <a href="https://github.com/lgse/strata" target="_blank" rel="noopener">Strata</a>)
-  of Kan-Linux are still welcome, pls refer to [our contributions to Linux community](https://kan-linux.org/about.html#oss).
-
-
-#### Fully open-source projects in Project Kan-Linux
-
-1. Kan-Agent(based on pi,  we maintain our standalone repo):  https://github.com/kan-linux/kan-agent
-2. Kan-Desktop-Shell(based on Omarchy desktop shell, we maintain our standalone repo):     https://github.com/kan-linux/kan-desktop-shell
-3. Hyprland(we maintain our own downstream fork):     https://github.com/kan-linux/Hyprland
-4. strata:       https://github.com/kan-linux/strata
-5. quickshell:   https://github.com/kan-linux/quickshell
-6. screenshot(we maintain our own downstream fork): https://github.com/kan-linux/screenshot
-7. ggml-hexagon(based on llama.cpp, we maintain our own downstream fork): https://github.com/kan-linux/ggml-hexagon
-8. kernel: https://github.com/kan-linux/kernel
-9. noctalia(candidate desktop shell, already verified on Kan-Linux v0.3.3):https://github.com/kan-linux/noctalia
-10. fcitx(we maintain our own downstream fork): https://github.com/kan-linux/fcitx5
-11. shirudo: https://github.com/kan-linux/shirudo
-12. linger(Linger is An Open-Source Personal Agent That Runs Fully on Your PC, TypeScript  + Go ): https://github.com/kantv-linux/linger
-
-All of these fully open-source projects can be built and tested since Kan-Linux v0.3.3(screenshot can be built and tested since Kan-Linux v0.3.4, which will be released on Nov 28, 2026) . **Feel free to join the corresponding projects according to your expertise.**  Details can be found at [how to contribute](https://kan-linux.org/contribute.html). 
 
 
 ## Quick Start
