@@ -31,7 +31,7 @@ Download and install Kan-Linux v0.3.6(will be released on Dec 12, 2026) firstly
 
 #### Build Kan-Linux LiveISO locally
 
-This step is not essential, but we will provide a guide to help you build Kan-Linux LiveISO locally via this repo, so you can build your own Kan-Linux-based OS.
+This step is not essential, but we will provide a guide to help you/distro-creators build the Kan-Linux LiveISO locally via this repo, so you can build your own Kan-Linux-based OS. This is especially useful for potential contributors: you may submit a PR if you find bugs in Kan-Linux, even for components outside of the below 11 fully open-source projects.
 
 TBD
 
