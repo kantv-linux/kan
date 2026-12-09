@@ -43,6 +43,7 @@ tree for the configuration actually used governs.
 - sudo — ISC
 - GRUB — GPL-3.0-or-later
 - Syslinux — GPL-2.0-or-later
+- Qemu — under GPLv2
 
 ## Cryptography and networking
 
