@@ -153,7 +153,7 @@ license; see the license file in each component's source tree.
 ## AI
 - llama.cpp — MIT
 - Linger — [Linger Open Source License](https://github.com/kantv-linux/linger/blob/main/LICENSE)
-- Kan-Agent — MIT
+- Kan-Agent
 - MiMo Code — MIT
 
 
