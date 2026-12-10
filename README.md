@@ -41,7 +41,7 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - No telemetry, no phoning home, no ads. Kan-Linux only talks when you tell it to. [**Verify it yourself with the bundled Wireshark**](https://github.com/kantv-linux/kan/discussions/49).
 
 - Agent-First
-  - **No traditional package manager (such as apt, dnf, pacman......) is included. Kan‑Agent is the native system component manager, and Flatpak is provided as supplementary app delivery (since v0.3.4).** [AI agents are a core component of Kan-Linux](https://github.com/kan-linux/kan-agent): they autonomously compile, deploy, install components, run system health checks, and resolve issues.
+  - **No traditional package manager (such as apt, dnf, pacman......) is included. Kan‑Agent is the native system component manager, and Flatpak is provided as supplementary app delivery (since v0.3.4).** AI agents are a core component of Kan-Linux: they autonomously compile, deploy, install components, run system health checks, and resolve issues.
   - llama.cpp-First --- A native, integrated llama.cpp edge inference engine is provided for local AI deployment.
   - Maintain a balance between Agent-first automation and plain human-readable interfaces and workflows.
 
