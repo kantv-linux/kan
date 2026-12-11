@@ -70,6 +70,7 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 ## Acknowledgements
 - Inspired by Omarchy(**"Convention over Configuration"**) and [Omarchy's desktop shell](https://github.com/omacom/omarchy)
 - Inspired by [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Thanks to [linger](https://heylinger.com/)(Linger is An Open-Source Personal Agent That Runs Fully on Your PC)
 - Thanks to the entire Linux community(various tech orgs, such as Redhat(RHEL/Fedora/QEMU), SPI(Debian), Linux Foundation, Linaro, Canonical(Ubuntu), System76(Pop!_OS), UnionTech(Deepin/UOS)... and tech stacks)
 - Thanks to the entire local AI community
 - The Kan Linux project wants to recognize and thank the hard work of Linux community & local AI community put in. We are grateful to be part of the Linux community & local AI community and provide this modern Desktop Linux operating system
