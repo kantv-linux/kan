@@ -73,7 +73,7 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 - Thanks to [Hyprland](https://github.com/hyprwm/hyprland)
 - Thanks to [quickshell](https://github.com/quickshell-mirror/quickshell)
 - Thanks to [Omarchy Desktop Shell](https://github.com/omacom/omarchy) — this is the only component we reuse from Omarchy Linux, and KDS (Kan‑Desktop‑Shell) is **currently based on** Omarchy Desktop Shell.
-- Thanks to [strata](https://github.com/lgse/strata)(The best file manager on Linux)
+- Thanks to [strata](https://github.com/lgse/strata)(the best file manager on Linux)
 - Thanks to the entire Linux community(various tech orgs, such as Redhat(RHEL/Fedora/QEMU), SPI(Debian), Linux Foundation, Linaro, Canonical(Ubuntu), System76(Pop!_OS), UnionTech(Deepin/UOS)... and tech stacks)
 - Thanks to [llama.cpp](https://github.com/ggml-org/llama.cpp)
 - Thanks to [Pi](https://github.com/earendil-works/pi)
