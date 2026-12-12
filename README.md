@@ -70,6 +70,9 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 ## Acknowledgements
 - Inspired by Omarchy(**"Convention over Configuration"**) and [Omarchy's desktop shell](https://github.com/omacom/omarchy)
 - Inspired by [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Thanks to [Hyprland](https://github.com/hyprwm/hyprland)
+- Thanks to [quickshell](https://github.com/quickshell-mirror/quickshell)
+- Thanks to [Omarchy Desktop Shell](https://github.com/omacom/omarchy)
 - Thanks to the entire Linux community(various tech orgs, such as Redhat(RHEL/Fedora/QEMU), SPI(Debian), Linux Foundation, Linaro, Canonical(Ubuntu), System76(Pop!_OS), UnionTech(Deepin/UOS)... and tech stacks)
 - Thanks to [llama.cpp](https://github.com/ggml-org/llama.cpp)
 - Thanks to [Pi](https://github.com/earendil-works/pi)
