@@ -78,7 +78,7 @@ Please refer to https://github.com/kan-linux/kan/releases/latest
 - Thanks to [Pi](https://github.com/earendil-works/pi)
 - Thanks to [linger](https://heylinger.com/)([Linger](https://github.com/simplexai-labs/linger) is An Open-Source Personal Agent That Runs Fully on Your PC)
 - Thanks to the entire local AI community
-- The Kan Linux project wants to recognize and thank the hard work of Linux community & local AI community put in. We are grateful to be part of the Linux community & local AI community and provide this modern Desktop Linux operating system
+- The Kan-Linux project and Kan-Linux org wants to recognize and thank **the hard work of Linux community & local AI community put in**. We are grateful to be part of the Linux community & local AI community and provide this modern Desktop Linux operating system
 
 
 ## Feature Request
