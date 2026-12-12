@@ -1,4 +1,4 @@
-# Source Available License
+# Kan-Linux License
 
 Kan-Linux (Kan) is licensed under a modified version of the Apache
 License 2.0, with the following additional conditions:
