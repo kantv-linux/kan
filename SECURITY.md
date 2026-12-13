@@ -1,37 +1,39 @@
 # Security Policy
 
- - [**Reporting a vulnerability**](#reporting-a-vulnerability)
- - [**Requirements**](#requirements)
+- [**Reporting a vulnerability**](#reporting-a-vulnerability)
+- [**Requirements**](#requirements)
+- [**Security Audits for Commercial Users**](#security-audits-for-commercial-users)
 
 ## Reporting a vulnerability
 
 > [!IMPORTANT]
-> The private security disclosure program is disabled until further notice. Please submit patches with fixes directly to the repo as public PRs. Emails will be ignored.
+> Private vulnerability reporting is disabled until further notice. Please submit fixes directly to the repository via public pull requests. Security emails will be ignored.
 
-If you have discovered a security vulnerability in this project that falls inside the [covered topics](#covered-topics), please report it privately. **Do not disclose it as a public issue.** This gives us time to work with you to fix the issue before public exposure, reducing the chance that the exploit will be used before a patch is released.
-
+If you discover a security vulnerability within the applicable scope, note our current process above.
+While we normally prefer private disclosure to coordinate fixes before public exposure, the private reporting channel is unavailable at this time.
 
 ### AI-powered code scan
 
-We greatly appreciate reports that reflect genuine research effort, and we are happy to spend our time reviewing them. Findings that an autonomous AI agent can surface on its own add little on top of the scans we already run.
+We value reports that come from genuine security research. Automated findings surfaced purely by AI agents generally add limited value beyond our existing automated scanning workflows.
 
 ### Requirements
 
-Before submitting your report, ensure you meet the following requirements:
+Before submitting your report or fix, please confirm the following:
+- You have read and understood this security policy.
+- You have checked whether the issue has already been reported; duplicate submissions may be closed.
+- AI may be used only as an assistive tool, in accordance with [AGENTS.md](AGENTS.md). We do not accept reports generated exclusively by AI.
+- Your report or pull request should include a working proof-of-concept, such as a script or supporting files.
 
-- You have read this policy and fully understand it.
-- You have searched for existing discussions of the issue. If it has already been reported, your report will likely be rejected as a duplicate.
-- AI is only permitted in an assistive capacity as stated in [AGENTS.md](AGENTS.md). We do not accept reports that are written exclusively by AI.
-- Your report must include a working Proof-of-Concept in the form of a script and/or attached files.
-
-Maintainers reserve the right to close the report if these requirements are not fulfilled.
+Maintainers reserve the right to close submissions that do not satisfy these requirements.
 
 ### Security track
 
-https://www.debian.org/security/
+References we follow for upstream security tracking:
+- https://www.debian.org/security/
+- https://security-tracker.debian.org/tracker/source-package/linux
+- https://sourceware.org/pipermail/libc-announce/2026
+- https://cve.now/
 
-https://security-tracker.debian.org/tracker/source-package/linux
+## Security Audits for Commercial Users
 
-https://sourceware.org/pipermail/libc-announce/2026
-
-https://cve.now/
+While Kan-Linux ships with built-in tooling including Wireshark to support security inspection, we may, at our discretion, provide source code upon request to commercial customers for independent security auditing. This is a voluntary offering, not a general license requirement, and we reserve the right to decline such requests.
