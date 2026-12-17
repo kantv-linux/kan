@@ -35,7 +35,8 @@ References we follow for upstream security tracking:
 - https://cve.now/
 - https://nvd.nist.gov/vuln
 - https://github.com/advisories
-- https://www.cert.org.cn/portal/index.htm
+- https://www.cert.org.cn/
+- https://www.cnvd.org.cn/
 
 ## Security Audits for Commercial Users
 
