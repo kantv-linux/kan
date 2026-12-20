@@ -1,6 +1,6 @@
 # Contributing to Kan-Linux
 
-Thanks for helping improve Kan-Linux(OS, Kan-Desktop-Shell, Kan-Land...). This guide covers setting up a development checkout, the checks to run before a pull request, and how changes are reviewed. 
+Thanks for helping improve Kan-Linux(OS, [Kan-Desktop-Shell](https://github.com/kan-linux/kan-desktop-shell), [Kan-Land](https://github.com/kan-linux/kan-desktop-shell)...). This guide covers setting up a development checkout, the checks to run before a pull request, and how changes are reviewed. 
 
 ## Principles
 
@@ -26,12 +26,12 @@ No particular domains of the codebase are necessarily on or off-limits for contr
 
 #### Prerequisites
 
-Download and install Kan-Linux v0.8.8(was released on Dec 19, 2026) firstly
+Download and install [latest Kan-Linux ISO](https://github.com/kan-linux/kan/releases/latest) firstly
 
 
 #### Build Kan-Linux LiveISO locally
 
-This step is not essential, but we will provide a guide to help you/distro-creators build the Kan-Linux LiveISO locally via this repo, so you can build your own Kan-Linux-based OS. This is especially useful for potential contributors: you may submit a PR if you find bugs in Kan-Linux, even for components outside of the below 11 fully open-source projects.
+This step is not essential, but we will provide a guide to help you build the Kan-Linux LiveISO locally via this repo, so you can build your own Kan-Linux-based OS. This is especially useful for potential contributors: you may submit a PR if you find bugs in Kan-Linux, even for components outside of the below fully open-source projects.
 
 TBD
 
@@ -46,6 +46,6 @@ All of these fully open-source projects can be built and tested since Kan-Linux 
 
 - To facilitate clear and effective communication, all discussions, comments, documentation and PRs in this project **should be** conducted in English. **English and Chinese are both fine** for issues, discussions and wiki.
 - Discussions, issues and PRs should include human-written content. **AI-assisted polish is accepted** and welcomed (many of us are non-native English speakers). **What matters is not who typed the content but whether a human understands it**.
--  A PR represents a long-term commitment — maintainers must review, integrate and support your code indefinitely. What matters is not who wrote the code but whether a human understands it: either fully, or at the 70–90% level, and is able to explain major changes to reviewers, even with AI assistance.
+-  A PR represents a long-term commitment — maintainers must review, integrate and support your code indefinitely. What matters is not who wrote the code but whether a human understands it: **either fully, or at the 70–90% level, and is able to explain major changes** to reviewers, even with AI assistance.
 -  Fully automated AI-generated content and fully automated PRs are not permitted. We value human connection and communication over fully AI-driven interaction. In other words, **Human in the Loop**.
 
