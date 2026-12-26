@@ -29,11 +29,13 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - Keep the LiveISO compact while supporting a rich set of modern desktop features.
   - The full self-hosting bootstrapping pipeline covers only the OS base system. Heavy desktop applications(chromium,[office suite](https://www.libreoffice.org/download-other/)...) are built separately on top of a fully bootstrapped Kan-Linux instance and distributed as optional artifacts (similar to the pinned official Firefox tar.gz/tar.xz releases).
   - **No GNOME or KDE desktop stacks.** While GTK and Qt are capable toolkits, Kan-Linux builds a lean, minimal desktop environment from scratch. Applications are pluggable, with no mandatory global metadata, introspection subsystems, or complex hidden runtime contracts.
+  
+- Hypr‑Arch --- Borrows Android’s core philosophy for Kan‑Linux OS, designed for **single-user desktop computing**; it may be the first Hypr‑Arch Linux OS(or Linux distro) in the world.
 
 - Monorepo --- Drawing lessons from many existing Linux distributions and the highly complicated [Yocto Project](https://www.yoctoproject.org/), Kan-Linux adopts an AOSP-style single-repository architecture. All source code resides in one repository to simplify development, builds, and maintenance.
 
 - Secure --- Our goal is not an unbreakable system, but to shrink the TCB and attack surface, while maximizing SBOM clarity and supply-chain security.
-  - Optimized for single-user desktop workflows to reduce attack surface.
+  - Optimized for **single-user desktop workflows** to reduce attack surface.
   - Source-built --- The base OS and its components are compiled from source, with a small explicit exception list: prebuilt artifacts such as Go, Rust, Firefox, Vulkan SDK, and user-installed software. This maximizes SBOM transparency and supply-chain auditability.
   - **SELinux is excluded intentionally to keep the TCB minimal.**
   - AI-native security audit pipeline --- Kan-Linux embeds LLM-powered source-level security auditing (GLM-5.3 and other high-capability models) as a mandatory pre-compilation gate, complementing human review. Security validation shifts from post-hoc binary scanning to source-code admission review.
