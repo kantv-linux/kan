@@ -48,13 +48,21 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - Maintain a balance between Agent-first automation and plain human-readable interfaces and workflows.
 
 
-
-
 ## Quick Start
 
 #### Screenshots and LiveISO
 
 Please refer to https://github.com/kan-linux/kan/releases/latest
+
+#### Inclusion Request
+Kan-Linux OS is built for developers and AI researchers. If you think your project is good/useful, you can [submit a request here](https://github.com/kan-linux/kan/issues) to have it included in the Kan-Linux OS image. We will review it and decide whether to ship it by default.
+
+#### Mirror Request
+
+If you run a site and would like to mirror Kan-Linux ISOs, please [submit a mirror request here](https://github.com/kan-linux/kan/issues). We will review your application and get back to you.
+
+The [only official source for Kan-Linux ISO releases is GitHub](https://github.com/kan-linux/kan/releases/latest). All other mirror or distribution sites are unofficial, unless they have submitted a mirror request, passed review and been added to our official mirror list.
+
 
 #### Living with Kan-Linux
 
