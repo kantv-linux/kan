@@ -37,7 +37,7 @@ TBD
 
 #### Fully open-source projects in Project Kan-Linux
 
-Pls refer to https://github.com/kan-linux/kan/discussions/54
+Pls refer to [Quick Start](https://github.com/kan-linux/kan/discussions/54)
 
 All of these fully open-source projects can be built and tested since Kan-Linux v0.3.6(has been released on Dec 12, 2026), **Feel free to join the corresponding projects according to your expertise.**
 
