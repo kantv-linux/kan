@@ -1,6 +1,6 @@
 # Contributing to Kan-Linux
 
-Thanks for helping improve Kan-Linux(OS, [Kan-Desktop-Shell](https://github.com/kan-linux/kan-desktop-shell), [Kan-Land](https://github.com/kan-linux/kan-desktop-shell)...). This guide covers setting up a development checkout, the checks to run before a pull request, and how changes are reviewed. 
+Thanks for helping improve Kan-Linux. This guide covers setting up a development checkout, the checks to run before a pull request, and how changes are reviewed. 
 
 ## Principles
 
@@ -37,7 +37,7 @@ TBD
 
 #### Fully open-source projects in Project Kan-Linux
 
-Pls refer to https://github.com/kantv-linux/kan/discussions/54
+Pls refer to https://github.com/kan-linux/kan/discussions/54
 
 All of these fully open-source projects can be built and tested since Kan-Linux v0.3.6(has been released on Dec 12, 2026), **Feel free to join the corresponding projects according to your expertise.**
 
