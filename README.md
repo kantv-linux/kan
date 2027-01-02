@@ -30,7 +30,7 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - The full self-hosting bootstrapping pipeline covers only the OS base system. Heavy desktop applications(chromium,[office suite](https://www.libreoffice.org/download-other/)...) are built separately on top of a fully bootstrapped Kan-Linux instance and distributed as optional artifacts (similar to the pinned official Firefox tar.gz/tar.xz releases).
   - **No GNOME or KDE desktop stacks.** While GTK and Qt are capable toolkits, Kan-Linux builds a lean, minimal desktop environment from scratch. Applications are pluggable, with no mandatory global metadata, introspection subsystems, or complex hidden runtime contracts.
   
-- Hypr‑Arch --- Borrows Android’s core philosophy for Kan‑Linux OS, designed for **single-user desktop computing**; it may be the first Hypr‑Arch Linux OS(or Linux distro) in the world.
+- Hypr‑Arch --- Borrows Android’s core philosophy for Kan‑Linux OS, designed for **single-user desktop computing**.
 
 - Monorepo --- Drawing lessons from many existing Linux distributions and the highly complicated [Yocto Project](https://www.yoctoproject.org/), Kan-Linux adopts an AOSP-style single-repository architecture. All source code resides in one repository to simplify development, builds, and maintenance.
 
@@ -46,6 +46,12 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
   - **No traditional package manager (such as apt, dnf, pacman......) is included. Kan‑Agent is the native system component manager, and Flatpak is provided as supplementary app delivery (since v0.3.4).** AI agents are a core component of Kan-Linux: they autonomously compile, deploy, install components, run system health checks, and resolve issues.
   - llama.cpp-First --- A native, integrated llama.cpp edge inference engine is provided for local AI deployment.
   - Maintain a balance between Agent-first automation and plain human-readable interfaces and workflows.
+
+- Windows-friendly
+
+  - Windows still offers the largest desktop application and game ecosystem, the home of professional and commercial software such as Microsoft Office, Adobe tools and CAD.
+
+  - Following the **technical evolution of Microsoft's Windows Subsystem for Linux (WSL)** — from early Wine-like API translation to running a real kernel on top of Hyper-V full virtualization — together with Google's Android Virtualization Framework (AVF) and the virtualization technology of the Linux community, we ship a VMware Workstation-like virtualization tool for Kan-Linux: instead of an API compatibility layer such as Wine, it runs a real Windows system for much fuller application compatibility; no multi-boot, no rebooting to switch systems — Kan-Linux users need not choose between the two worlds, and can **use the vast Windows software library right inside Kan-Linux**. 
 
 
 ## Quick Start
