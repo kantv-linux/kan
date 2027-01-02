@@ -51,7 +51,7 @@ The main goal of Kan-Linux is to build a <b>concise, secure and Agent-First</b> 
 
   - Windows still offers the largest desktop application and game ecosystem, the home of professional and commercial software such as Microsoft Office, Adobe tools and CAD.
 
-  - Following the **technical evolution of Microsoft's Windows Subsystem for Linux (WSL)** — from early Wine-like API translation to running a real kernel on top of Hyper-V full virtualization — together with Google's Android Virtualization Framework (AVF) and the virtualization technology of the Linux community, we ship a VMware Workstation-like virtualization tool for Kan-Linux: **instead of an API compatibility layer such as Wine**, it runs a real Windows system for much fuller application compatibility; no multi-boot, no rebooting to switch systems — Kan-Linux users need not choose between the two worlds, and can **use the vast Windows software library right inside Kan-Linux**. 
+  - Following the **technical evolution of Microsoft's Windows Subsystem for Linux (WSL)** — from early Wine-like API translation to running a real kernel on top of Hyper-V full virtualization — together with Google's Android Virtualization Framework (AVF) and the virtualization technology of the Linux community, we ship a VMware Workstation-like virtualization tool for Kan-Linux(since v0.9.0): **instead of an API compatibility layer such as Wine**, it runs a real Windows system for much fuller application compatibility; no multi-boot, no rebooting to switch systems — Kan-Linux users need not choose between the two worlds, and can **use the vast Windows software library right inside Kan-Linux**. 
 
 
 ## Quick Start
